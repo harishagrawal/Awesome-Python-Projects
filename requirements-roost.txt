@@ -1,0 +1,4 @@
+
+-r /var/tmp/Roost/RoostGPT/python-bedrock-test/5fe37110-07d5-41bc-ba51-60b55b7a0e1d/source/Awesome-Python-Projects/BlogApp/requirements.txtDjango
+Pillow
+pytest
